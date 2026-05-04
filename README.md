@@ -1,4 +1,4 @@
-To view Project:go to https://vercel.com/sharmasoumya4211-6485s-projects/eventify
+To view Project:go to https://eventify-xi-ten.vercel.app/
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
